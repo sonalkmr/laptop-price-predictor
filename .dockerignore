@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment (VERY IMPORTANT)
+venv/
+.env/
+
+# Git
+.git/
+.gitignore
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large / unnecessary files
+#*.pkl
+*.csv
+*.zip
+*.tar
+*.gz
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+.git/
